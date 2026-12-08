@@ -1,0 +1,35 @@
+{
+    "dataset": "cifake",
+    "num_classes": 2,
+    "class_mapping": {
+        "real": 0,
+        "fake": 1
+    },
+    "models": [
+        "majority",
+        "svm",
+        "cnn",
+        "resnet",
+        "clip_cached"
+    ],
+    "dataset_size": {
+        "train": 86952,
+        "validation": 9668,
+        "test": 19092
+    },
+    "image_size": {
+        "cnn": 32,
+        "resnet": 224,
+        "clip": 224
+    },
+    "training": {
+        "seed": 42,
+        "epochs": 10,
+        "batch_size": 32,
+        "learning_rate": 0.0001,
+        "optimizer": "AdamW",
+        "loss": "BCEWithLogitsLoss",
+        "threshold": 0.5,
+        "checkpoint_selection": "validation_accuracy"
+    }
+}

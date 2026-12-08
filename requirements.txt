@@ -1,0 +1,16 @@
+torch>=2.6
+torchvision>=0.21
+numpy
+pandas
+scipy
+scikit-learn>=1.3
+Pillow
+open_clip_torch
+joblib
+matplotlib
+grad-cam
+tqdm
+gradio>=5,<7
+datasets
+huggingface_hub
+kaggle

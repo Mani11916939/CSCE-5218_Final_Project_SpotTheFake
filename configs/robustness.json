@@ -1,0 +1,29 @@
+{
+    "seed": 42,
+    "threshold": 0.5,
+    "evaluation_split": "test",
+    "degradations": {
+        "jpeg": [75, 50, 25, 10],
+        "blur": [0.5, 1, 2, 3],
+        "resize": [0.75, 0.5, 0.25],
+        "screenshot": {
+            "resize_scale": 0.5,
+            "jpeg_quality": 50
+        }
+    },
+    "format_standardization": {
+        "jpeg_quality": 95
+    },
+    "training_augmentation": {
+        "probability": 0.5,
+        "jpeg_quality": [25, 50, 75],
+        "blur_radius": [0.5, 1, 2]
+    },
+    "metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "auroc"
+    ]
+}

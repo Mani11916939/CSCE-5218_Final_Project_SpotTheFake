@@ -1,0 +1,39 @@
+{
+    "dataset": "genimage",
+    "training_generator": "sd14",
+    "unseen_generators": [
+        "midjourney",
+        "biggan",
+        "adm"
+    ],
+    "dataset_size": {
+        "train": 7000,
+        "validation": 1000,
+        "test": 31998
+    },
+    "image_size": 224,
+    "training": {
+        "primary_seed": 42,
+        "multi_seeds": [42, 123, 2026],
+        "epochs": 10,
+        "batch_size": 32,
+        "learning_rate": 0.0001,
+        "optimizer": "AdamW",
+        "loss": "BCEWithLogitsLoss",
+        "threshold": 0.5,
+        "checkpoint_selection": "validation_accuracy"
+    },
+    "clip": {
+        "architecture": "ViT-B-16",
+        "pretrained": "openai",
+        "embedding_dimension": 512,
+        "freeze_encoder": true,
+        "normalize_embeddings": true
+    },
+    "ablations": [
+        "resnet_random",
+        "resnet_frozen",
+        "resnet_aug",
+        "resnet_format"
+    ]
+}
